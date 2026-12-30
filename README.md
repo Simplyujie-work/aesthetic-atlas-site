@@ -9,8 +9,8 @@ Open the site: https://simplyujie-work.github.io/aesthetic-atlas-site/
 
 ## Images · 图片
 
-Only images recorded as public domain or openly licensed are shown, 229 in all. Each one is credited on the site, with its license where one applies. Other works appear as text with a link to the source.
+Only images recorded as public domain or openly licensed are shown, 229 in all. Each one is credited on the site, with its license where one applies. Other works show a color card of their style, with a link to the original at its source.
 
-只展示记录为公有领域或开放许可的图片，共 229 张，网站内附有署名与许可。其余作品只保留文字与来源链接。
+只展示记录为公有领域或开放许可的图片，共 229 张，网站内附有署名与许可。其余作品以风格色卡代替，并附上通往原图来源的链接。
 
 If you hold rights in something shown here and want it changed or removed, please open an issue. 如果你是权利人，希望更正或移除内容，请提交 issue。
